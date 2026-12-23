@@ -28,9 +28,8 @@ Unfortunately, Github Action projects cannot be run locally. You must rely on th
 
 ### 4. Check code style
 
-Before opening a pull request, ensure that you have installed all dependencies so the pre-commit hooks will run.
-These hooks will run ESLint according to the [.eslintrc.json](./.eslintrc.json),
-style the code according to the [.prettierrc.json](./.prettierrc.json), and package the code into the `dist` directory which is required for Github Actions code.
+Before committing, run `bun lint` and `bun format` to check ESLint rules and style the code according to the [.prettierrc.json](./.prettierrc.json).
+Generated `dist` files do not need to be committed. Pull request checks build them from source, and releases update them automatically.
 
 ### 5. Add documentation for new or updated functionality
 

@@ -9,7 +9,7 @@
     "format-check": "prettier --check .",
     "lint": "eslint .",
     "package": "bun build src/main.ts --outdir dist/ --target node --sourcemap=external",
-    "pre-commit": "bun lint && bun format && bun package && git add .",
+    "pre-commit": "bun lint && bun format && git add -- . ':(exclude)dist'",
     "prepare": "husky",
     "test": "bun test"
   },
