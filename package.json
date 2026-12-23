@@ -9,8 +9,6 @@
     "format-check": "prettier --check .",
     "lint": "eslint .",
     "package": "bun build src/main.ts --outdir dist/ --target node --sourcemap=external",
-    "pre-commit": "bun lint && bun format && git add -- . ':(exclude)dist'",
-    "prepare": "husky",
     "test": "bun test"
   },
   "repository": {
@@ -31,7 +29,6 @@
   "devDependencies": {
     "@types/bun": "1.4.2",
     "eslint": "10.11.0",
-    "husky": "9.1.7",
     "prettier": "3.9.8",
     "type-fest": "5.10.0",
     "typescript": "6.0.3",
