@@ -24,7 +24,7 @@ jobs:
         run: bun i
 
       - name: Run Lint
-        run: bun lint
+        run: bun lint-check
 
       - name: Type Check
         run: bun tsc
