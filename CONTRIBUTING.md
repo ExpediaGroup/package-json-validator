@@ -28,7 +28,8 @@ Unfortunately, Github Action projects cannot be run locally. You must rely on th
 
 ### 4. Check code style
 
-Before committing, run `bun lint` and `bun format` to check ESLint rules and style the code according to the [.prettierrc.json](./.prettierrc.json).
+Before committing, run `bun lint` and `bun format` to apply Oxlint fixes and style the code according to the [.prettierrc.json](./.prettierrc.json).
+Validate the changes with `bun tsc`, `bun lint-check`, `bun format-check`, and `bun test`, then run `bun package` to verify that the action builds successfully.
 Generated `dist` files do not need to be committed. Pull request checks build them from source, and releases update them automatically.
 
 ### 5. Add documentation for new or updated functionality
