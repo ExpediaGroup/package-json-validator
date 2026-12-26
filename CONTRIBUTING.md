@@ -38,7 +38,7 @@ Please review all of the .md files in this project to see if they are impacted b
 
 ### 6. Format Commits
 
-This project uses [Semantic Release](https://github.com/semantic-release/semantic-release) for versioning. As such, commits need to follow the format: `<type>(<scope>): <short summary>`. All fields are required.
+This project uses [release-please](https://github.com/googleapis/release-please) for versioning. As such, commits need to follow the format: `<type>(<scope>): <short summary>`. All fields are required.
 
 ### 7. Submit Pull Request and describe the change
 
@@ -53,6 +53,8 @@ Upon Pull Request submission, your code will be reviewed by the maintainers. The
 
 One (human) reviewer will need to sign off on your Pull Request before it can be merged.
 
-### 8. Release to Github Marketplace
+### 8. Release
 
-Once your change has been merged, a new release will be created to the repository. In order to allow others to consume this change, you will need to publish the change as a separate release to the Github Marketplace. Follow [these instructions](https://docs.github.com/en/actions/creating-actions/publishing-actions-in-github-marketplace) to do so.
+After your change is merged, release-please creates or updates a release pull request containing the changelog, version, and generated action distribution. Review and merge that pull request to create the GitHub release and update the major action tag. The workflow uses the built-in `GITHUB_TOKEN` and does not require a personal access token.
+
+To publish the release to the Github Marketplace, follow [these instructions](https://docs.github.com/en/actions/creating-actions/publishing-actions-in-github-marketplace).
